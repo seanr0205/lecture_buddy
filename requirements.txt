@@ -1,0 +1,6 @@
+numpy
+sounddevice
+anthropic
+openai
+mss
+pillow
